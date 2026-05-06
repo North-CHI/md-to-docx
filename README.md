@@ -1,3 +1,5 @@
+[English](README.md) | [中文](README.zh-CN.md)
+
 # md-to-docx
 
 Claude Code skill for creating Word documents (.docx) with **native OMML math equations** from Markdown with LaTeX-formatted formulas.
